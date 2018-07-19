@@ -4,6 +4,7 @@ This is quick on how to publish and ship a new release of eDisGo.
 1. Check `setup.py`
     1. Version correct?
     2. Version of depending packages: Are lower and upper limit are correct? Are new versions included? Are all upper version bounds in line with dependencies of [eTraGo](https://github.com/openego/etrago) and [eGo](https://github.com/openego/ego)?
+2. Update version number in [conf.py](https://github.com/openego/eDisGo/blob/dev/doc/conf.py) 
 2. Make sure desired changes (PRs) are merged to `dev`
 2. Check docs
     1. [Build docs locally](https://edisgo.readthedocs.io/en/dev/dev_notes.html#documentation)
