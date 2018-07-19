@@ -13,6 +13,7 @@ This is quick on how to publish and ship a new release of eDisGo.
 3. What's new
     1. Set release date in "What's new"
     2. Make sure list of changes, bug fixes and new features is complete. Consider to scan issue attached to the milestone that were closed
+    3. Add latest "What's new" to [What's new documentation](https://github.com/openego/eDisGo/blob/master/doc/whatsnew.rst) 
 
 ### Actual release process
 1. Create a PR from `dev` to `master`
